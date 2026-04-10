@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# Vector store (regenerate from source docs)
+chroma_db/
+
+# Temp files
+*.tmp
+.DS_Store
